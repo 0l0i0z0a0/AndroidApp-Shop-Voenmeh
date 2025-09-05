@@ -1,0 +1,62 @@
+[
+  {
+    "model": "Микромашина",
+    "price": 25000.0,
+    "releaseDate": "2020-01-01",
+    "bodyType": "Sedan",
+    "rentalConditions": [
+      {
+        "age": 25,
+        "drivingExperience": 3,
+        "insurance": true,
+        "dailyMileageLimit": 100.0,
+        "payment": "Credit Card",
+        "numberOfContracts": 1
+      }
+    ],
+    "availability": [
+      "2023-10-13T11:11:11"
+    ],
+    "url" : "https://avatars.mds.yandex.net/get-vertis-journal/3934100/2021-01-19-2c5996d983f64716bbd554e321b49db8.jpg_1622737068729/orig"
+  },
+  {
+    "model": "Красивый додж",
+    "price": 25000.0,
+    "releaseDate": "2020-01-01",
+    "bodyType": "Sedan",
+    "rentalConditions": [
+      {
+        "age": 25,
+        "drivingExperience": 3,
+        "insurance": true,
+        "dailyMileageLimit": 100.0,
+        "payment": "Credit Card",
+        "numberOfContracts": 1
+      }
+    ],
+    "availability": [
+      "2023-10-13T11:11:11"
+    ],
+    "url" : "https://avatars.mds.yandex.net/get-vertis-journal/4465444/dodge_challenger_srt_super_stock.jpg_1678886052077/orig"
+  },
+  {
+    "model": "Старый красивый додж",
+    "price": 25000.0,
+    "releaseDate": "2020-01-01",
+    "bodyType": "Sedan",
+    "rentalConditions": [
+      {
+        "age": 25,
+        "drivingExperience": 3,
+        "insurance": true,
+        "dailyMileageLimit": 100.0,
+        "payment": "Credit Card",
+        "numberOfContracts": 1
+      }
+    ],
+    "availability": [
+      "2023-10-13T11:11:11"
+    ],
+    "url" : "https://yt3.googleusercontent.com/kL31i_MOAQsVxNe1-newhlqFvo8n0M4Kc7O1yQ-I6rlv0u0qg3xWJZAu1Co_4dFPw1G0dqUXwA=s900-c-k-c0x00ffffff-no-rj"
+  }
+]
